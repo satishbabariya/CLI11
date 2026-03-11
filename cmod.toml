@@ -1,0 +1,16 @@
+[package]
+name = "github.com/CLIUtils/CLI11"
+version = "2.6.2"
+edition = "2023"
+description = "CLI11 is a command line parser for C++11 and beyond"
+authors = ["Henry Schreiner"]
+license = "BSD-3-Clause"
+
+[toolchain]
+compiler = "clang"
+cxx_standard = "17"
+
+[build]
+type = "static-lib"
+include_dirs = ["include"]
+exclude = ["**/*.cppm", "**/*.cpp"]
