@@ -6,7 +6,7 @@ authors = []
 
 [module]
 name = "com.github.cmod_ecosystem.CLI11"
-root = "src/lib.cppm"
+root = "src/modules/CLI11.cppm"
 
 [dependencies]
 
@@ -17,12 +17,12 @@ root = "src/lib.cppm"
 [features]
 
 [compat]
-cpp = ">=11"
+cpp = ">=20"
 platforms = []
 
 [toolchain]
 compiler = "clang"
-cxx_standard = "11"
+cxx_standard = "20"
 
 [build]
 type = "static-lib"
